@@ -3,11 +3,11 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
 <head>
-<!-- 2026-07-15 Wed 09:57 -->
+<!-- 2026-07-16 Thu 01:08 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Representación IEEE 754 de una coma flotante</title>
-<meta name="author" content="Jososo" />
+<meta name="author" content="ALMEIDA" />
 <meta name="generator" content="Org Mode" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -52,24 +52,24 @@
 <h2>&Iacute;ndice</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orga3807f8">1. El estándar IEEE 754 para dato climáticos</a>
+<li><a href="#orgd32c08e">1. El estándar IEEE 754 para dato climáticos</a>
 <ul>
-<li><a href="#org97e90df">1.1. Representación</a></li>
-<li><a href="#org73a6340">1.2. En 32 bits</a>
+<li><a href="#orgc4b141c">1.1. Representación</a></li>
+<li><a href="#org8d5824f">1.2. En 32 bits</a>
 <ul>
-<li><a href="#org44a3c6c">1.2.1. El exponente</a></li>
+<li><a href="#org666649c">1.2.1. El exponente</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#orge6b6044">2. Transformación</a>
+<li><a href="#orgd066388">2. Transformación</a>
 <ul>
-<li><a href="#orgf6d9d89">2.1. Decimal a binario</a></li>
-<li><a href="#org49a11df">2.2. Binario a hexadecimal</a></li>
+<li><a href="#org6052bc5">2.1. Decimal a binario</a></li>
+<li><a href="#orgc5f95ef">2.2. Binario a hexadecimal</a></li>
 </ul>
 </li>
-<li><a href="#org352f3be">3. Conversión para el usuario</a></li>
-<li><a href="#org4f3d370">4. Referencias</a></li>
+<li><a href="#org716b147">3. Conversión para el usuario</a></li>
+<li><a href="#org0382f2c">4. Referencias</a></li>
 </ul>
 </div>
 </div>
@@ -77,8 +77,8 @@
 #+crea
 tor: Emacs 27.1 (Org mode 9.7.5)
 </p>
-<div id="outline-container-orga3807f8" class="outline-2">
-<h2 id="orga3807f8"><span class="section-number-2">1.</span> El estándar IEEE 754 para dato climáticos</h2>
+<div id="outline-container-orgd32c08e" class="outline-2">
+<h2 id="orgd32c08e"><span class="section-number-2">1.</span> El estándar IEEE 754 para dato climáticos</h2>
 <div class="outline-text-2" id="text-1">
 <p>
 Según IEEE, este estándar proporciona métodos para transformar la coma
@@ -90,8 +90,8 @@ viceversa, y por consiguiente a hexadecimal. Pero ¿Cómo se representa
 el estándar IEEE 754?
 </p>
 </div>
-<div id="outline-container-org97e90df" class="outline-3">
-<h3 id="org97e90df"><span class="section-number-3">1.1.</span> Representación</h3>
+<div id="outline-container-orgc4b141c" class="outline-3">
+<h3 id="orgc4b141c"><span class="section-number-3">1.1.</span> Representación</h3>
 <div class="outline-text-3" id="text-1-1">
 <p>
 Para su representación binaria se define como:
@@ -117,8 +117,8 @@ En binario quedaría representado como:
 </div>
 </div>
 
-<div id="outline-container-org73a6340" class="outline-3">
-<h3 id="org73a6340"><span class="section-number-3">1.2.</span> En 32 bits</h3>
+<div id="outline-container-org8d5824f" class="outline-3">
+<h3 id="org8d5824f"><span class="section-number-3">1.2.</span> En 32 bits</h3>
 <div class="outline-text-3" id="text-1-2">
 <p>
 En este caso para la representación del estándar IEEE 754 se utilizan
@@ -131,8 +131,8 @@ En este caso para la representación del estándar IEEE 754 se utilizan
 <li>23 Bits para la mantisa.</li>
 </ul>
 </div>
-<div id="outline-container-org44a3c6c" class="outline-4">
-<h4 id="org44a3c6c"><span class="section-number-4">1.2.1.</span> El exponente</h4>
+<div id="outline-container-org666649c" class="outline-4">
+<h4 id="org666649c"><span class="section-number-4">1.2.1.</span> El exponente</h4>
 <div class="outline-text-4" id="text-1-2-1">
 <p>
 Para sesgar el exponente se aplica la siguiente formula:
@@ -151,12 +151,12 @@ Donde \(k\) es el número de bits del exponente.
 </div>
 </div>
 </div>
-<div id="outline-container-orge6b6044" class="outline-2">
-<h2 id="orge6b6044"><span class="section-number-2">2.</span> Transformación</h2>
+<div id="outline-container-orgd066388" class="outline-2">
+<h2 id="orgd066388"><span class="section-number-2">2.</span> Transformación</h2>
 <div class="outline-text-2" id="text-2">
 </div>
-<div id="outline-container-orgf6d9d89" class="outline-3">
-<h3 id="orgf6d9d89"><span class="section-number-3">2.1.</span> Decimal a binario</h3>
+<div id="outline-container-org6052bc5" class="outline-3">
+<h3 id="org6052bc5"><span class="section-number-3">2.1.</span> Decimal a binario</h3>
 <div class="outline-text-3" id="text-2-1">
 <p>
 Entendiendo la teoría que hay por detrás podemos calcular y
@@ -239,8 +239,8 @@ S & E & M \\
 </div>
 </div>
 
-<div id="outline-container-org49a11df" class="outline-3">
-<h3 id="org49a11df"><span class="section-number-3">2.2.</span> Binario a hexadecimal</h3>
+<div id="outline-container-orgc5f95ef" class="outline-3">
+<h3 id="orgc5f95ef"><span class="section-number-3">2.2.</span> Binario a hexadecimal</h3>
 <div class="outline-text-3" id="text-2-2">
 <p>
 Teniendo el numero en el estándar IEEE 754 tomamos bloques de 4 en 4 y
@@ -272,8 +272,8 @@ Es decir:
 </div>
 </div>
 
-<div id="outline-container-org352f3be" class="outline-2">
-<h2 id="org352f3be"><span class="section-number-2">3.</span> Conversión para el usuario</h2>
+<div id="outline-container-org716b147" class="outline-2">
+<h2 id="org716b147"><span class="section-number-2">3.</span> Conversión para el usuario</h2>
 <div class="outline-text-2" id="text-3">
 <div id="conversor-ieee754">
   <input type="number" id="inputDecimal" step="any" placeholder="Ingrese un decimal">
@@ -393,8 +393,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="outline-container-org4f3d370" class="outline-2">
-<h2 id="org4f3d370"><span class="section-number-2">4.</span> Referencias</h2>
+<div id="outline-container-org0382f2c" class="outline-2">
+<h2 id="org0382f2c"><span class="section-number-2">4.</span> Referencias</h2>
 <div class="outline-text-2" id="text-4">
 <ul class="org-ul">
 <li><a href="https://standards.ieee.org/ieee/754/6210/">Página web estandar IEEE 754</a></li>
@@ -405,8 +405,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 <div id="postamble" class="status">
-<p class="author">Autor: Jososo</p>
-<p class="date">Created: 2026-07-15 Wed 09:57</p>
+<p class="author">Autor: ALMEIDA</p>
+<p class="date">Created: 2026-07-16 Thu 01:08</p>
 </div>
 </body>
 </html>
